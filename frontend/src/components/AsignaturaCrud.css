@@ -1,0 +1,69 @@
+/* Estilos personalizados para complementar Bootstrap */
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.table th {
+  border-top: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.badge {
+  font-size: 0.85em;
+}
+
+/* Animaciones suaves */
+.modal-content {
+  border-radius: 12px;
+}
+
+.table-hover tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+/* Iconos personalizados */
+.bi {
+  vertical-align: -0.125em;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .table-responsive {
+    font-size: 0.9rem;
+  }
+  
+  .btn-group .btn {
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Efectos hover modernos */
+.btn:hover {
+  transform: translateY(-1px);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  transition: box-shadow 0.3s ease;
+}
